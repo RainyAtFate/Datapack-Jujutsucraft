@@ -53,7 +53,7 @@ gamerule globalSoundEvents true
 gamerule jjkuIdleTransfigurationPowerMultiplier 1
 gamerule jjkuNoPowerProgress false
 gamerule disableElytraMovementCheck false
-gamerule jjkuSukunaPossession true
+gamerule jjkuSukunaPossession false
 gamerule jjshSixEyesSelectPercent 1
 gamerule jjkuHardcoreMode true
 gamerule cullingGame true
